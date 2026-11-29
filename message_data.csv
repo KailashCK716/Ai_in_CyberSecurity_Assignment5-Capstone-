@@ -1,0 +1,201 @@
+message_id,message_text,label,email
+MSG046,"Your account will expire, confirm your details.",Phishing,user***@example.com
+MSG016,Your meeting is scheduled for tomorrow.,Normal,user***@example.com
+MSG031,Your meeting is scheduled for tomorrow.,Normal,user***@example.com
+MSG009,Files appear encrypted unexpectedly.,Ransomware,user***@example.com
+MSG029,Security warning: suspicious file detected.,Malware,user***@example.com
+MSG016,Security warning: suspicious file detected.,Malware,user***@example.com
+MSG020,"Your account will expire, confirm your details.",Phishing,user***@example.com
+MSG021,Suspicious file encryption activity detected.,Ransomware,user***@example.com
+MSG025,Suspicious file encryption activity detected.,Ransomware,user***@example.com
+MSG046,Your account statement is available.,Normal,user***@example.com
+MSG017,Immediate account verification required.,Phishing,user***@example.com
+MSG033,Ransomware activity detected in the system.,Ransomware,user***@example.com
+MSG016,Files appear encrypted unexpectedly.,Ransomware,user***@example.com
+MSG029,"You have won a prize, claim your reward.",Phishing,user***@example.com
+MSG037,Ransomware activity detected in the system.,Ransomware,user***@example.com
+MSG028,Your files are inaccessible due to encryption.,Ransomware,user***@example.com
+MSG007,Immediate account verification required.,Phishing,user***@example.com
+MSG003,Files appear encrypted unexpectedly.,Ransomware,user***@example.com
+MSG033,Urgent: verify your account immediately.,Phishing,user***@example.com
+MSG019,Immediate account verification required.,Phishing,user***@example.com
+MSG025,Suspicious software attachment detected.,Malware,user***@example.com
+MSG017,Your account statement is available.,Normal,user***@example.com
+MSG049,Suspicious software attachment detected.,Malware,user***@example.com
+MSG044,"Your account will expire, confirm your details.",Phishing,user***@example.com
+MSG016,"Your account will expire, confirm your details.",Phishing,user***@example.com
+MSG011,"You have won a prize, claim your reward.",Phishing,user***@example.com
+MSG035,"You have won a prize, claim your reward.",Phishing,user***@example.com
+MSG018,Urgent: verify your account immediately.,Phishing,user***@example.com
+MSG026,Security warning: suspicious file detected.,Malware,user***@example.com
+MSG033,Suspicious software attachment detected.,Malware,user***@example.com
+MSG010,Your monthly report is ready.,Normal,user***@example.com
+MSG019,Your account statement is available.,Normal,user***@example.com
+MSG006,Immediate account verification required.,Phishing,user***@example.com
+MSG026,"Your account will expire, confirm your details.",Phishing,user***@example.com
+MSG001,Your files are inaccessible due to encryption.,Ransomware,user***@example.com
+MSG005,Unknown executable file received.,Malware,user***@example.com
+MSG036,Suspicious software attachment detected.,Malware,user***@example.com
+MSG038,Suspicious software attachment detected.,Malware,user***@example.com
+MSG015,Ransomware activity detected in the system.,Ransomware,user***@example.com
+MSG027,Immediate account verification required.,Phishing,user***@example.com
+MSG030,Immediate account verification required.,Phishing,user***@example.com
+MSG048,Suspicious file encryption activity detected.,Ransomware,user***@example.com
+MSG039,Your meeting is scheduled for tomorrow.,Normal,user***@example.com
+MSG025,Your account statement is available.,Normal,user***@example.com
+MSG023,Unknown executable file received.,Malware,user***@example.com
+MSG046,Ransomware activity detected in the system.,Ransomware,user***@example.com
+MSG030,Your account statement is available.,Normal,user***@example.com
+MSG020,Please review the attached project document.,Normal,user***@example.com
+MSG044,Security warning: suspicious file detected.,Malware,user***@example.com
+MSG037,"Your account will expire, confirm your details.",Phishing,user***@example.com
+MSG015,Potential malicious attachment identified.,Malware,user***@example.com
+MSG024,Suspicious file encryption activity detected.,Ransomware,user***@example.com
+MSG006,Your account statement is available.,Normal,user***@example.com
+MSG027,Unknown executable file received.,Malware,user***@example.com
+MSG018,Unknown executable file received.,Malware,user***@example.com
+MSG024,"Your account will expire, confirm your details.",Phishing,user***@example.com
+MSG041,Security warning: suspicious file detected.,Malware,user***@example.com
+MSG049,"Your account will expire, confirm your details.",Phishing,user***@example.com
+MSG023,Your files are inaccessible due to encryption.,Ransomware,user***@example.com
+MSG047,"Your account will expire, confirm your details.",Phishing,user***@example.com
+MSG020,Ransomware activity detected in the system.,Ransomware,user***@example.com
+MSG048,Immediate account verification required.,Phishing,user***@example.com
+MSG032,Your meeting is scheduled for tomorrow.,Normal,user***@example.com
+MSG013,Please review the attached project document.,Normal,user***@example.com
+MSG036,Your meeting is scheduled for tomorrow.,Normal,user***@example.com
+MSG020,Suspicious software attachment detected.,Malware,user***@example.com
+MSG043,Your monthly report is ready.,Normal,user***@example.com
+MSG040,Ransomware activity detected in the system.,Ransomware,user***@example.com
+MSG041,Immediate account verification required.,Phishing,user***@example.com
+MSG037,Suspicious software attachment detected.,Malware,user***@example.com
+MSG002,"Your account will expire, confirm your details.",Phishing,user***@example.com
+MSG028,Suspicious software attachment detected.,Malware,user***@example.com
+MSG013,Suspicious file encryption activity detected.,Ransomware,user***@example.com
+MSG042,Please review the attached project document.,Normal,user***@example.com
+MSG019,Security warning: suspicious file detected.,Malware,user***@example.com
+MSG014,Unknown executable file received.,Malware,user***@example.com
+MSG027,Your monthly report is ready.,Normal,user***@example.com
+MSG040,Suspicious software attachment detected.,Malware,user***@example.com
+MSG001,Potential malicious attachment identified.,Malware,user***@example.com
+MSG012,Potential malicious attachment identified.,Malware,user***@example.com
+MSG003,Your meeting is scheduled for tomorrow.,Normal,user***@example.com
+MSG028,Immediate account verification required.,Phishing,user***@example.com
+MSG047,Your account statement is available.,Normal,user***@example.com
+MSG038,Your files are inaccessible due to encryption.,Ransomware,user***@example.com
+MSG042,Your files are inaccessible due to encryption.,Ransomware,user***@example.com
+MSG036,"You have won a prize, claim your reward.",Phishing,user***@example.com
+MSG012,Files appear encrypted unexpectedly.,Ransomware,user***@example.com
+MSG037,Your account statement is available.,Normal,user***@example.com
+MSG041,Your files are inaccessible due to encryption.,Ransomware,user***@example.com
+MSG012,"You have won a prize, claim your reward.",Phishing,user***@example.com
+MSG023,Your monthly report is ready.,Normal,user***@example.com
+MSG042,Suspicious software attachment detected.,Malware,user***@example.com
+MSG002,Unknown executable file received.,Malware,user***@example.com
+MSG034,Your monthly report is ready.,Normal,user***@example.com
+MSG012,Please review the attached project document.,Normal,user***@example.com
+MSG045,Your files are inaccessible due to encryption.,Ransomware,user***@example.com
+MSG010,Suspicious file encryption activity detected.,Ransomware,user***@example.com
+MSG007,Your meeting is scheduled for tomorrow.,Normal,user***@example.com
+MSG028,Your monthly report is ready.,Normal,user***@example.com
+MSG021,Security warning: suspicious file detected.,Malware,user***@example.com
+MSG005,Please review the attached project document.,Normal,user***@example.com
+MSG033,Your account statement is available.,Normal,user***@example.com
+MSG043,Security warning: suspicious file detected.,Malware,user***@example.com
+MSG046,Potential malicious attachment identified.,Malware,user***@example.com
+MSG010,Potential malicious attachment identified.,Malware,user***@example.com
+MSG045,Security warning: suspicious file detected.,Malware,user***@example.com
+MSG011,Please review the attached project document.,Normal,user***@example.com
+MSG013,Urgent: verify your account immediately.,Phishing,user***@example.com
+MSG013,Security warning: suspicious file detected.,Malware,user***@example.com
+MSG047,Potential malicious attachment identified.,Malware,user***@example.com
+MSG017,Suspicious file encryption activity detected.,Ransomware,user***@example.com
+MSG001,Please review the attached project document.,Normal,user***@example.com
+MSG049,Files appear encrypted unexpectedly.,Ransomware,user***@example.com
+MSG004,Your files are inaccessible due to encryption.,Ransomware,user***@example.com
+MSG021,"Your account will expire, confirm your details.",Phishing,user***@example.com
+MSG024,Potential malicious attachment identified.,Malware,user***@example.com
+MSG015,"You have won a prize, claim your reward.",Phishing,user***@example.com
+MSG045,Your account statement is available.,Normal,user***@example.com
+MSG014,Suspicious file encryption activity detected.,Ransomware,user***@example.com
+MSG029,Your account statement is available.,Normal,user***@example.com
+MSG041,Please review the attached project document.,Normal,user***@example.com
+MSG009,Unknown executable file received.,Malware,user***@example.com
+MSG006,Ransomware activity detected in the system.,Ransomware,user***@example.com
+MSG007,Your files are inaccessible due to encryption.,Ransomware,user***@example.com
+MSG026,Your monthly report is ready.,Normal,user***@example.com
+MSG024,Your account statement is available.,Normal,user***@example.com
+MSG035,Files appear encrypted unexpectedly.,Ransomware,user***@example.com
+MSG048,Potential malicious attachment identified.,Malware,user***@example.com
+MSG032,Immediate account verification required.,Phishing,user***@example.com
+MSG040,Please review the attached project document.,Normal,user***@example.com
+MSG019,Your files are inaccessible due to encryption.,Ransomware,user***@example.com
+MSG048,Please review the attached project document.,Normal,user***@example.com
+MSG045,"Your account will expire, confirm your details.",Phishing,user***@example.com
+MSG005,Files appear encrypted unexpectedly.,Ransomware,user***@example.com
+MSG044,Your account statement is available.,Normal,user***@example.com
+MSG039,Potential malicious attachment identified.,Malware,user***@example.com
+MSG004,Please review the attached project document.,Normal,user***@example.com
+MSG006,Unknown executable file received.,Malware,user***@example.com
+MSG004,Immediate account verification required.,Phishing,user***@example.com
+MSG034,Suspicious software attachment detected.,Malware,user***@example.com
+MSG031,Files appear encrypted unexpectedly.,Ransomware,user***@example.com
+MSG029,Files appear encrypted unexpectedly.,Ransomware,user***@example.com
+MSG036,Files appear encrypted unexpectedly.,Ransomware,user***@example.com
+MSG050,Your monthly report is ready.,Normal,user***@example.com
+MSG031,"You have won a prize, claim your reward.",Phishing,user***@example.com
+MSG035,Your monthly report is ready.,Normal,user***@example.com
+MSG008,Your meeting is scheduled for tomorrow.,Normal,user***@example.com
+MSG011,Security warning: suspicious file detected.,Malware,user***@example.com
+MSG042,Immediate account verification required.,Phishing,user***@example.com
+MSG034,Immediate account verification required.,Phishing,user***@example.com
+MSG027,Your files are inaccessible due to encryption.,Ransomware,user***@example.com
+MSG032,Your files are inaccessible due to encryption.,Ransomware,user***@example.com
+MSG040,"Your account will expire, confirm your details.",Phishing,user***@example.com
+MSG009,Please review the attached project document.,Normal,user***@example.com
+MSG014,Please review the attached project document.,Normal,user***@example.com
+MSG010,Urgent: verify your account immediately.,Phishing,user***@example.com
+MSG022,Files appear encrypted unexpectedly.,Ransomware,user***@example.com
+MSG032,Suspicious software attachment detected.,Malware,user***@example.com
+MSG018,Your account statement is available.,Normal,user***@example.com
+MSG023,Urgent: verify your account immediately.,Phishing,user***@example.com
+MSG026,Ransomware activity detected in the system.,Ransomware,user***@example.com
+MSG035,Potential malicious attachment identified.,Malware,user***@example.com
+MSG018,Your files are inaccessible due to encryption.,Ransomware,user***@example.com
+MSG034,Your files are inaccessible due to encryption.,Ransomware,user***@example.com
+MSG014,Urgent: verify your account immediately.,Phishing,user***@example.com
+MSG005,"You have won a prize, claim your reward.",Phishing,user***@example.com
+MSG008,Security warning: suspicious file detected.,Malware,user***@example.com
+MSG001,"You have won a prize, claim your reward.",Phishing,user***@example.com
+MSG047,Ransomware activity detected in the system.,Ransomware,user***@example.com
+MSG009,"You have won a prize, claim your reward.",Phishing,user***@example.com
+MSG049,Your monthly report is ready.,Normal,user***@example.com
+MSG039,Immediate account verification required.,Phishing,user***@example.com
+MSG022,Your meeting is scheduled for tomorrow.,Normal,user***@example.com
+MSG008,Urgent: verify your account immediately.,Phishing,user***@example.com
+MSG011,Your files are inaccessible due to encryption.,Ransomware,user***@example.com
+MSG043,Files appear encrypted unexpectedly.,Ransomware,user***@example.com
+MSG030,Security warning: suspicious file detected.,Malware,user***@example.com
+MSG038,Your meeting is scheduled for tomorrow.,Normal,user***@example.com
+MSG008,Ransomware activity detected in the system.,Ransomware,user***@example.com
+MSG044,Your files are inaccessible due to encryption.,Ransomware,user***@example.com
+MSG002,Your account statement is available.,Normal,user***@example.com
+MSG003,"You have won a prize, claim your reward.",Phishing,user***@example.com
+MSG050,Security warning: suspicious file detected.,Malware,user***@example.com
+MSG031,Security warning: suspicious file detected.,Malware,user***@example.com
+MSG002,Your files are inaccessible due to encryption.,Ransomware,user***@example.com
+MSG004,Security warning: suspicious file detected.,Malware,user***@example.com
+MSG050,Urgent: verify your account immediately.,Phishing,user***@example.com
+MSG017,Suspicious software attachment detected.,Malware,user***@example.com
+MSG038,Urgent: verify your account immediately.,Phishing,user***@example.com
+MSG025,Urgent: verify your account immediately.,Phishing,user***@example.com
+MSG022,Suspicious software attachment detected.,Malware,user***@example.com
+MSG050,Your files are inaccessible due to encryption.,Ransomware,user***@example.com
+MSG021,Your monthly report is ready.,Normal,user***@example.com
+MSG039,Your files are inaccessible due to encryption.,Ransomware,user***@example.com
+MSG022,"Your account will expire, confirm your details.",Phishing,user***@example.com
+MSG007,Unknown executable file received.,Malware,user***@example.com
+MSG015,Your account statement is available.,Normal,user***@example.com
+MSG043,"Your account will expire, confirm your details.",Phishing,user***@example.com
+MSG030,Your files are inaccessible due to encryption.,Ransomware,user***@example.com
+MSG003,Unknown executable file received.,Malware,user***@example.com

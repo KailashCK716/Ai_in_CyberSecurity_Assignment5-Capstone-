@@ -1,0 +1,6 @@
+Scenario,Category,Decision Tree,Neural Network,NN Score,Risk,Human Review
+Normal Activity,Safe,Normal,Normal,0.4282,Low,Yes
+Phishing Message,Phishing,Normal,Normal,0.4282,Medium,Yes
+Repeated Failed Logins,Safe,Suspicious,Suspicious,0.9884,High,Yes
+Unusual Large Download,Safe,Suspicious,Suspicious,0.7212,Medium,No
+Conflicting Indicators,Phishing,Normal,Normal,0.4282,Medium,Yes
